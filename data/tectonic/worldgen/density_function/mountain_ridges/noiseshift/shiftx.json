@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:noise",
+  "noise": "tectonic:mountain_ridges/base",
+  "shift_x": 10,
+  "shift_z": 0,
+  "xz_scale": 1.7,
+  "y_scale": 1
+}
