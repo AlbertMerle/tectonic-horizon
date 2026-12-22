@@ -7,8 +7,22 @@ Horizon native mod that adds a **Tectonic-Style** world type (`terrain:tectonic_
 
 ## Build & Install
 
+Run the install script from this repository:
+
 ```bash
-horizon-launcher native-build /home/albert/HRZ/terrain \
+./install.sh
+```
+
+By default it builds the mod and installs it into the `horizon` instance using that instance's current Horizon version. To target another instance or a specific installed Horizon version:
+
+```bash
+./install.sh --instance horizon --version snapshot-2026-11-15-db7638b
+```
+
+Use `./install.sh --help` for all options. The equivalent manual command is:
+
+```bash
+horizon-launcher native-build "$PWD" \
   --instance horizon \
   --version snapshot-2026-11-15-db7638b \
   --trust-native-code
@@ -19,3 +33,5 @@ Or build the portable `.hmod` package with:
 ```bash
 cargo horizon-mod build
 ```
+
+The resulting package is written to `target/horizon-mod/terrain.hmod`.
